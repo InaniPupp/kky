@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "name": {
+    "en": "KKY",
+    "zh-CN": "KKY",
+    "zh-TW": "KKY",
+    "ja": "KKY",
+    "ko": "KKY"
+  },
+  "description": "Violet-haired techwear girl · 39-part Live2D character, Three-stage hair physics, AIUEO lip-sync, blinking & starry eyes.",
+  "license": "All Rights Reserved",
+  "characters": [
+    {
+      "pack": "characters/kky/pack.json"
+    }
+  ],
+  "author": "kky"
+}
