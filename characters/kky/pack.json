@@ -1,6 +1,10 @@
 {
   "schema": 1,
   "id": "kky",
+  "creator": {
+    "name": "kky",
+    "url": "https://github.com/InaniPupp"
+  },
   "order": 100,
   "accent": "#8B5CF6",
   "assetBase": ".",
@@ -23,41 +27,37 @@
     "zh-CN": {
       "name": "KKY",
       "studioTitle": "KKY Studio",
-      "tagline": "紫发红瞳 · 机能外套少女 · 39 件精拆模型",
-      "featureHint": "三段后发摆锤、AIUEO 口型、眨眼与星星眼",
+      "tagline": "紫发红瞳 · 机能外套少女 · 50 件精拆模型",
+      "featureHint": "外套前后片、短裤、双腿、鞋、双手与袖口细分；三段后发摆动、AIUEO 口型、眨眼与星星眼",
       "keywords": "KKY kky 紫发 红瞳 机能风 外套 少女 换角色 switch character"
     },
     "zh-TW": {
       "name": "KKY",
       "studioTitle": "KKY Studio",
-      "tagline": "紫髮紅瞳 · 機能外套少女 · 39 件精拆模型",
-      "featureHint": "三段後髮擺錘、AIUEO 口型、眨眼與星星眼",
+      "tagline": "紫髮紅瞳 · 機能外套少女 · 50 件精拆模型",
+      "featureHint": "外套前後片、短褲、雙腿、鞋、雙手與袖口細分；三段後髮擺動、AIUEO 口型、眨眼與星星眼",
       "keywords": "KKY kky 紫髮 紅瞳 機能風 外套 少女 換角色 switch character"
     },
     "en": {
       "name": "KKY",
       "studioTitle": "KKY Studio",
-      "tagline": "Violet-Haired Techwear Girl · 39 Parts",
-      "featureHint": "Three-stage hair physics, AIUEO lip-sync, blinking & starry eyes",
+      "tagline": "Violet-Haired Techwear Girl · 50 Parts",
+      "featureHint": "Split coat, shorts, legs, shoes, hands & cuffs; three-stage hair physics, AIUEO lip-sync, blinking & starry eyes",
       "keywords": "KKY kky violet hair red eyes techwear jacket girl switch character"
     },
     "ja": {
       "name": "KKY",
       "studioTitle": "KKY Studio",
-      "tagline": "紫髪赤瞳のテックウェア少女・39パーツ",
-      "featureHint": "3段ヘア物理、AIUEOリップシンク、まばたきと星目",
+      "tagline": "紫髪赤瞳のテックウェア少女・50パーツ",
+      "featureHint": "コート前後・ショートパンツ・両脚・靴・両手・袖口を細分化。3段ヘア物理、AIUEOリップシンク、まばたきと星目",
       "keywords": "KKY kky 紫髪 赤目 テックウェア ジャケット 少女 キャラクター切替"
     },
     "ko": {
       "name": "KKY",
       "studioTitle": "KKY Studio",
-      "tagline": "보라색 머리 붉은 눈 테크웨어 소녀 · 39개 파트",
-      "featureHint": "3단 머리 물리, AIUEO 립싱크, 눈 깜빡임과 별 눈",
+      "tagline": "보라색 머리 붉은 눈 테크웨어 소녀 · 50개 파트",
+      "featureHint": "코트 앞뒤·반바지·양다리·신발·양손·커프스 세분화, 3단 머리 물리, AIUEO 립싱크, 눈 깜빡임과 별 눈",
       "keywords": "KKY kky 보라색 머리 붉은 눈 테크웨어 자켓 소녀 캐릭터 변경"
     }
-  },
-  "creator": {
-    "name": "kky",
-    "url": "https://github.com/InaniPupp"
   }
 }

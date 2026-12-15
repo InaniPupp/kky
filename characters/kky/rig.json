@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "KKY · Nano Banana 3 Live2D",
-  "version": "1.0.0-nb3-rgba",
+  "version": "1.1.0-nb3-rgba",
   "headPivot": [
     583,
     430
@@ -22,6 +22,10 @@
     584.5,
     422.5
   ],
+  "expressionAxes": {
+    "openMouth": 0,
+    "closedMouth": 0
+  },
   "bust": false,
   "canvasWidth": 1152,
   "canvasHeight": 1536,
@@ -49,11 +53,121 @@
       "opacity": 1
     },
     {
-      "id": "body_inner",
-      "name": "Body",
-      "nameZh": "身体",
+      "id": "jacket_torso_back",
+      "name": "Coat Back Lining",
+      "nameZh": "外套后片",
       "group": "body",
       "zIndex": 1,
+      "pivot": [
+        580,
+        529.3
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "parts/jacket_torso_back.png",
+      "bounds": {
+        "x": 312,
+        "y": 425,
+        "w": 537,
+        "h": 687
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "leg_R",
+      "name": "Right Leg",
+      "nameZh": "右腿",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        530.5,
+        735
+      ],
+      "meshCols": 8,
+      "meshRows": 12,
+      "src": "parts/leg_R.png",
+      "bounds": {
+        "x": 475,
+        "y": 733,
+        "w": 112,
+        "h": 605
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "leg_L",
+      "name": "Left Leg",
+      "nameZh": "左腿",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        639,
+        735
+      ],
+      "meshCols": 8,
+      "meshRows": 12,
+      "src": "parts/leg_L.png",
+      "bounds": {
+        "x": 584,
+        "y": 733,
+        "w": 111,
+        "h": 605
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "shoe_R",
+      "name": "Right Shoe",
+      "nameZh": "右鞋",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        543.5,
+        1336
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "parts/shoe_R.png",
+      "bounds": {
+        "x": 504,
+        "y": 1334,
+        "w": 80,
+        "h": 184
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "shoe_L",
+      "name": "Left Shoe",
+      "nameZh": "左鞋",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        619.5,
+        1336
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "parts/shoe_L.png",
+      "bounds": {
+        "x": 580,
+        "y": 1334,
+        "w": 80,
+        "h": 184
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Torso & Top",
+      "nameZh": "躯干与上衣",
+      "group": "body",
+      "zIndex": 6,
       "pivot": [
         583,
         600
@@ -62,20 +176,64 @@
       "meshRows": 36,
       "src": "parts/body_inner.png",
       "bounds": {
+        "x": 487,
+        "y": 431,
+        "w": 193,
+        "h": 372
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "skirt_shorts",
+      "name": "Shorts",
+      "nameZh": "短裤",
+      "group": "body",
+      "zIndex": 7,
+      "pivot": [
+        585,
+        735
+      ],
+      "meshCols": 10,
+      "meshRows": 8,
+      "src": "parts/skirt_shorts.png",
+      "bounds": {
+        "x": 472,
+        "y": 733,
+        "w": 227,
+        "h": 139
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "jacket_torso",
+      "name": "Coat Front Panels",
+      "nameZh": "外套前片",
+      "group": "body",
+      "zIndex": 8,
+      "pivot": [
+        581.5,
+        529.3
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "parts/jacket_torso.png",
+      "bounds": {
         "x": 312,
         "y": 425,
         "w": 540,
-        "h": 1092
+        "h": 687
       },
       "visible": true,
       "opacity": 1
     },
     {
       "id": "arm_R",
-      "name": "Right Arm",
-      "nameZh": "右臂",
+      "name": "Right Sleeve",
+      "nameZh": "右袖",
       "group": "body",
-      "zIndex": 2,
+      "zIndex": 9,
       "pivot": [
         505,
         502
@@ -84,20 +242,20 @@
       "meshRows": 14,
       "src": "parts/arm_R.png",
       "bounds": {
-        "x": 208,
+        "x": 321,
         "y": 476,
-        "w": 319,
-        "h": 389
+        "w": 206,
+        "h": 306
       },
       "visible": true,
       "opacity": 1
     },
     {
       "id": "arm_L",
-      "name": "Left Arm",
-      "nameZh": "左臂",
+      "name": "Left Sleeve",
+      "nameZh": "左袖",
       "group": "body",
-      "zIndex": 3,
+      "zIndex": 10,
       "pivot": [
         661,
         502
@@ -108,8 +266,96 @@
       "bounds": {
         "x": 643,
         "y": 477,
-        "w": 305,
-        "h": 388
+        "w": 200,
+        "h": 310
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hand_R",
+      "name": "Right Hand",
+      "nameZh": "右手",
+      "group": "body",
+      "zIndex": 11,
+      "pivot": [
+        302.32,
+        798.49
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/hand_R.png",
+      "bounds": {
+        "x": 208,
+        "y": 762,
+        "w": 129,
+        "h": 103
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hand_L",
+      "name": "Left Hand",
+      "nameZh": "左手",
+      "group": "body",
+      "zIndex": 12,
+      "pivot": [
+        855.61,
+        797.45
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/hand_L.png",
+      "bounds": {
+        "x": 821,
+        "y": 759,
+        "w": 127,
+        "h": 106
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "sleeve_cuff_R",
+      "name": "Right Cuff",
+      "nameZh": "右袖口",
+      "group": "body",
+      "zIndex": 13,
+      "pivot": [
+        339,
+        777
+      ],
+      "meshCols": 6,
+      "meshRows": 8,
+      "src": "parts/sleeve_cuff_R.png",
+      "bounds": {
+        "x": 260,
+        "y": 708,
+        "w": 159,
+        "h": 139
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "sleeve_cuff_L",
+      "name": "Left Cuff",
+      "nameZh": "左袖口",
+      "group": "body",
+      "zIndex": 14,
+      "pivot": [
+        825,
+        777
+      ],
+      "meshCols": 6,
+      "meshRows": 8,
+      "src": "parts/sleeve_cuff_L.png",
+      "bounds": {
+        "x": 750,
+        "y": 708,
+        "w": 151,
+        "h": 139
       },
       "visible": true,
       "opacity": 1
@@ -119,7 +365,7 @@
       "name": "Face Base",
       "nameZh": "面部底",
       "group": "head",
-      "zIndex": 4,
+      "zIndex": 15,
       "pivot": [
         583,
         430
@@ -141,7 +387,7 @@
       "name": "Nose",
       "nameZh": "鼻子",
       "group": "face",
-      "zIndex": 5,
+      "zIndex": 16,
       "pivot": [
         584.5,
         402.5
@@ -163,7 +409,7 @@
       "name": "Right Eye White",
       "nameZh": "右眼白",
       "group": "face",
-      "zIndex": 6,
+      "zIndex": 17,
       "pivot": [
         552.5,
         383
@@ -185,7 +431,7 @@
       "name": "Left Eye White",
       "nameZh": "左眼白",
       "group": "face",
-      "zIndex": 7,
+      "zIndex": 18,
       "pivot": [
         617,
         385
@@ -207,7 +453,7 @@
       "name": "Right Iris",
       "nameZh": "右虹膜",
       "group": "face",
-      "zIndex": 8,
+      "zIndex": 19,
       "pivot": [
         552.5,
         383
@@ -230,7 +476,7 @@
       "name": "Left Iris",
       "nameZh": "左虹膜",
       "group": "face",
-      "zIndex": 9,
+      "zIndex": 20,
       "pivot": [
         617,
         385
@@ -253,7 +499,7 @@
       "name": "Right Highlight",
       "nameZh": "右Highlight",
       "group": "face",
-      "zIndex": 10,
+      "zIndex": 21,
       "pivot": [
         552.5,
         383
@@ -276,7 +522,7 @@
       "name": "Left Highlight",
       "nameZh": "左Highlight",
       "group": "face",
-      "zIndex": 11,
+      "zIndex": 22,
       "pivot": [
         617,
         385
@@ -299,7 +545,7 @@
       "name": "Right Sub Highlight",
       "nameZh": "右Sub Highlight",
       "group": "face",
-      "zIndex": 12,
+      "zIndex": 23,
       "pivot": [
         552.5,
         383
@@ -322,7 +568,7 @@
       "name": "Left Sub Highlight",
       "nameZh": "左Sub Highlight",
       "group": "face",
-      "zIndex": 13,
+      "zIndex": 24,
       "pivot": [
         617,
         385
@@ -345,7 +591,7 @@
       "name": "Right Starry Eye",
       "nameZh": "右Starry Eye",
       "group": "face",
-      "zIndex": 14,
+      "zIndex": 25,
       "pivot": [
         552.5,
         383
@@ -368,7 +614,7 @@
       "name": "Left Starry Eye",
       "nameZh": "左Starry Eye",
       "group": "face",
-      "zIndex": 15,
+      "zIndex": 26,
       "pivot": [
         617,
         385
@@ -391,7 +637,7 @@
       "name": "Right Lower Lashes",
       "nameZh": "右下睫毛",
       "group": "face",
-      "zIndex": 16,
+      "zIndex": 27,
       "pivot": [
         552.5,
         383
@@ -413,7 +659,7 @@
       "name": "Left Lower Lashes",
       "nameZh": "左下睫毛",
       "group": "face",
-      "zIndex": 17,
+      "zIndex": 28,
       "pivot": [
         617,
         385
@@ -435,7 +681,7 @@
       "name": "Right Upper Lashes",
       "nameZh": "右上睫毛",
       "group": "face",
-      "zIndex": 18,
+      "zIndex": 29,
       "pivot": [
         552.5,
         383
@@ -457,7 +703,7 @@
       "name": "Left Upper Lashes",
       "nameZh": "左上睫毛",
       "group": "face",
-      "zIndex": 19,
+      "zIndex": 30,
       "pivot": [
         617,
         385
@@ -479,7 +725,7 @@
       "name": "Right Lash Crease",
       "nameZh": "右Lash Crease",
       "group": "face",
-      "zIndex": 20,
+      "zIndex": 31,
       "pivot": [
         552.5,
         383
@@ -501,7 +747,7 @@
       "name": "Left Lash Crease",
       "nameZh": "左Lash Crease",
       "group": "face",
-      "zIndex": 21,
+      "zIndex": 32,
       "pivot": [
         617,
         385
@@ -523,7 +769,7 @@
       "name": "Right Closed Eye",
       "nameZh": "右Closed Eye",
       "group": "face",
-      "zIndex": 22,
+      "zIndex": 33,
       "pivot": [
         552.5,
         383
@@ -545,7 +791,7 @@
       "name": "Left Closed Eye",
       "nameZh": "左Closed Eye",
       "group": "face",
-      "zIndex": 23,
+      "zIndex": 34,
       "pivot": [
         617,
         385
@@ -567,7 +813,7 @@
       "name": "Mouth Cavity",
       "nameZh": "口腔",
       "group": "face",
-      "zIndex": 24,
+      "zIndex": 35,
       "pivot": [
         584.5,
         422.5
@@ -589,7 +835,7 @@
       "name": "Tongue",
       "nameZh": "舌头",
       "group": "face",
-      "zIndex": 25,
+      "zIndex": 36,
       "pivot": [
         584.5,
         422.5
@@ -612,7 +858,7 @@
       "name": "Teeth",
       "nameZh": "牙齿",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 37,
       "pivot": [
         584.5,
         422.5
@@ -635,7 +881,7 @@
       "name": "Open Mouth",
       "nameZh": "张口唇形",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 38,
       "pivot": [
         584.5,
         422.5
@@ -657,7 +903,7 @@
       "name": "Pout Mouth",
       "nameZh": "嘟嘴",
       "group": "face",
-      "zIndex": 28,
+      "zIndex": 39,
       "pivot": [
         584.5,
         422.5
@@ -679,7 +925,7 @@
       "name": "Closed Mouth",
       "nameZh": "闭嘴",
       "group": "face",
-      "zIndex": 29,
+      "zIndex": 40,
       "pivot": [
         584.5,
         422.5
@@ -701,7 +947,7 @@
       "name": "Right Brow",
       "nameZh": "右眉",
       "group": "face",
-      "zIndex": 30,
+      "zIndex": 41,
       "pivot": [
         552,
         357.5
@@ -723,7 +969,7 @@
       "name": "Left Brow",
       "nameZh": "左眉",
       "group": "face",
-      "zIndex": 31,
+      "zIndex": 42,
       "pivot": [
         623,
         359.5
@@ -745,7 +991,7 @@
       "name": "Right Side Lock",
       "nameZh": "右侧发",
       "group": "hair",
-      "zIndex": 32,
+      "zIndex": 43,
       "pivot": [
         538,
         263
@@ -767,7 +1013,7 @@
       "name": "Left Side Lock",
       "nameZh": "左侧发",
       "group": "hair",
-      "zIndex": 33,
+      "zIndex": 44,
       "pivot": [
         639,
         261
@@ -789,7 +1035,7 @@
       "name": "Bangs",
       "nameZh": "刘海",
       "group": "hair",
-      "zIndex": 34,
+      "zIndex": 45,
       "pivot": [
         601,
         268.8
@@ -811,7 +1057,7 @@
       "name": "Right Earring",
       "nameZh": "右耳环",
       "group": "head",
-      "zIndex": 35,
+      "zIndex": 46,
       "pivot": [
         526,
         399
@@ -833,7 +1079,7 @@
       "name": "Left Earring",
       "nameZh": "左耳环",
       "group": "head",
-      "zIndex": 36,
+      "zIndex": 47,
       "pivot": [
         637.5,
         397
@@ -855,7 +1101,7 @@
       "name": "X Hairpin",
       "nameZh": "X 发夹",
       "group": "hair",
-      "zIndex": 37,
+      "zIndex": 48,
       "pivot": [
         524.5,
         334
@@ -877,7 +1123,7 @@
       "name": "Head Ribbon",
       "nameZh": "头饰蝴蝶结",
       "group": "accessory",
-      "zIndex": 38,
+      "zIndex": 49,
       "pivot": [
         498.5,
         339
