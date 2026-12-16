@@ -1,6 +1,10 @@
 # KKY — standalone LangCore Live2D package
 
-Violet-haired techwear girl, 53-part Live2D character rig produced from a single illustration with the Nano Banana 3 split workflow (4-pass batch split + extra mouth/eye/arm/coat/hand passes).
+Violet-haired techwear girl, 55-part Live2D character rig produced from a single illustration with the Nano Banana 3 split workflow (4-pass batch split + extra mouth/eye/arm/coat/hand passes).
+
+## Version 1.2.1
+
+- Fixed the wrist layering: the cuff is now split into an inner/back layer (`sleeve_cuff_back_L/R`) and an outer/front layer (`sleeve_cuff_L/R`); the palm sits between them so the hand emerges from inside the sleeve opening instead of looking like it is behind the whole cuff.
 
 ## Version 1.2.0
 
@@ -27,7 +31,7 @@ Violet-haired techwear girl, 53-part Live2D character rig produced from a single
 
 - `langcore.json` — package manifest (`schema: 1`), one character `kky`
 - `characters/kky/pack.json` — Studio pack metadata (`assetBase: "."`, 5 locales)
-- `characters/kky/rig.json` — schema 2 rig, 53 parts, part sources `parts/<id>.png`
+- `characters/kky/rig.json` — schema 2 rig, 55 parts, part sources `parts/<id>.png`
 - `characters/kky/parts/*.png` — full-canvas native RGBA part sheets, cropped by bounds
 - `characters/kky/avatar.png` — transparent portrait
 - `characters/kky/LICENSE.md` — artwork terms
