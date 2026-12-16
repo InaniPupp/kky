@@ -1,11 +1,16 @@
 # KKY — standalone LangCore Live2D package
 
-Violet-haired techwear girl, 50-part Live2D character rig produced from a single illustration with the Nano Banana 3 split workflow (4-pass batch split + extra mouth/eye/arm/coat passes).
+Violet-haired techwear girl, 53-part Live2D character rig produced from a single illustration with the Nano Banana 3 split workflow (4-pass batch split + extra mouth/eye/arm/coat/hand passes).
+
+## Version 1.2.0
+
+- Removed the separate shorts part; the shorts are now fused into the left/right leg parts (`leg_L/R`), so the shorts/thigh seam is gone.
+- Both hands now have independent finger and thumb joints: palm (`hand_L/R`) + fingers (`ribbon_fingers_L/R`) + thumb (`ribbon_thumb_L/R`), driven by the Studio's grip follow-through for livelier hand motion.
 
 ## Version 1.1.0
 
 - Mouth animation now uses a calibrated shared expression frame (`expressionAxes`), fixing the open-mouth anchor and the teeth position while the mouth opens.
-- Finer body/outfit split: coat front panels and back lining, torso + top, shorts, both legs, both shoes.
+- Finer body/outfit split: coat front panels and back lining, torso + top, both legs, both shoes (the separate shorts part from that release was removed in 1.2.0).
 - Finer arm split: coat sleeves (`arm_L/R` anchors) plus separate hands and cuffs per side.
 
 ## Use with LangCore Live2D Studio (zero-deploy)
@@ -22,7 +27,7 @@ Violet-haired techwear girl, 50-part Live2D character rig produced from a single
 
 - `langcore.json` — package manifest (`schema: 1`), one character `kky`
 - `characters/kky/pack.json` — Studio pack metadata (`assetBase: "."`, 5 locales)
-- `characters/kky/rig.json` — schema 2 rig, 50 parts, part sources `parts/<id>.png`
+- `characters/kky/rig.json` — schema 2 rig, 53 parts, part sources `parts/<id>.png`
 - `characters/kky/parts/*.png` — full-canvas native RGBA part sheets, cropped by bounds
 - `characters/kky/avatar.png` — transparent portrait
 - `characters/kky/LICENSE.md` — artwork terms
